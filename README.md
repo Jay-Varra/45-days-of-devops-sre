@@ -1,6 +1,6 @@
 # 45 Days of DevOps & SRE
 
-Performance Engineer (11 yrs) and Platform Support (5 yrs) → **Site Reliability / DevOps Engineer**.
+Hands-on learning log: DevOps & SRE tooling, built on 16 years in performance engineering and platform support.
 45 days in public, from 29 Nov 2026 to 13 Jan 2027: one log per day here, and one post per day on LinkedIn.
 
 **Stack:** Linux · Bash · Python · Git · Docker · GitHub Actions · Jenkins · AWS · Terraform · Ansible · Kubernetes · Helm · Argo CD · Prometheus · Grafana · Loki · k6
